@@ -16,7 +16,7 @@ Lightweight ASP.NET Core (.NET 8) Web API that stores employee documents in Mong
 
 ## Configuration
 1. Do NOT commit credentials to Git. Remove any connection strings with embedded credentials before pushing.
-2. Edit `appsettings.json` (or use environment variables / user secrets). Example section:
+2. Edit `appsettings.json` (or use environment variables / user secrets). Example section:<br>
    "EmployeeStoreDB": { "EmployeesCollectionName": "Employees", "ConnectionString": "mongodb+srv://<username>:<password>@cluster0.xxxxx.mongodb.net/", "DatabaseName": "EmployeeDB" }
 
 - For CI or public repos prefer environment variables. Use ASP.NET Core config naming: `EmployeeStoreDB__ConnectionString` and `EmployeeStoreDB__DatabaseName`.
@@ -38,7 +38,7 @@ CLI option:
 - PUT /api/employees/{id} — update
 - DELETE /api/employees/{id} — delete
 
-Example POST body (do not include `Id`):
+Example POST body (do not include `Id`):<br>
   { "name": "Jane Doe", "department": "Engineering", "position": "Developer", "email": "jane@example.com", "phone": "555-0100", "salary": 75000, "dateOfJoining": "2024-01-15T00:00:00", "isActive": true }
 
 
